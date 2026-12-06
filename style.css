@@ -239,3 +239,7 @@ dialog::backdrop{background:rgba(42,31,26,.55);backdrop-filter:blur(3px)}
   .trust{gap:18px}.hero p{font-size:16.5px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+.demo-bar{background:#fff3c4;color:#5a4300;text-align:center;font-size:14px;padding:10px 16px}
+.demo-bar a{color:#5a4300;font-weight:700}
+.hero-art .h img{border-radius:28px;aspect-ratio:1;box-shadow:0 30px 50px -25px rgba(42,31,26,.5)}

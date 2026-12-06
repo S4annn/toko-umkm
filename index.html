@@ -3,104 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Senja Roastery · Kopi lokal disangrai segar di Yogyakarta</title>
-<meta name="description" content="Toko online kopi lokal: biji kopi Nusantara yang disangrai setiap minggu, drip bag, alat seduh, dan merchandise. Pesan langsung lewat WhatsApp.">
+<title>Toko WA · Buat toko online yang pesanannya masuk ke WhatsApp</title>
+<meta name="description" content="Buat toko online gratis untuk UMKM dalam lima menit. Pembeli memilih produk, ongkir dan promo dihitung otomatis, lalu pesanan rapi langsung masuk ke WhatsApp-mu.">
 <meta name="theme-color" content="#f7f2ea">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Senja Roastery · Toko kopi online">
-<meta property="og:description" content="Kopi lokal disangrai segar di Yogyakarta. Pesan langsung lewat WhatsApp.">
-<meta property="og:image" content="og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Toko WA · Toko online gratis, pesanan masuk WhatsApp">
+<meta property="og:description" content="Buat toko online untuk UMKM dalam lima menit. Gratis, tanpa aplikasi tambahan.">
+<meta property="og:image" content="/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/builder.css">
 </head>
 <body>
-<a class="skip" href="#belanja">Langsung ke produk</a>
-<div class="promo-bar" id="promoBar">Gratis ongkir kurir Jogja untuk belanja di atas Rp150.000 · Pakai kode <b>SENJA10</b> untuk diskon 10%</div>
+<header class="hdr s"><div class="wrap hdr-in">
+  <a href="/" class="logo" aria-label="Toko WA, beranda"><span class="sun" aria-hidden="true"></span>Toko<em>WA</em></a>
+  <nav class="links" aria-label="Utama"><a href="/#cara">Cara kerja</a><a href="/demo">Contoh toko</a></nav>
+  <div class="acts"><a class="btn dark sm" href="#buat" id="hdrCta">Buat toko</a></div>
+</div></header>
 
-<header class="hdr" id="hdr">
-  <div class="wrap hdr-in">
-    <a href="#" class="logo" aria-label="Senja Roastery, ke atas"><span class="sun" aria-hidden="true"></span>Senja<em>Roastery</em></a>
-    <nav class="links" aria-label="Utama"><a href="#belanja">Belanja</a><a href="#cara">Cara pesan</a><a href="#tentang">Tentang kami</a></nav>
-    <div class="acts">
-      <button class="ib" id="favBtn" type="button" aria-label="Favorit"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.3 8.4 3 5 6.4 5c2 0 3.3 1.1 4 2.3h3.2C14.3 6.1 15.6 5 17.6 5 21 5 22.7 8.4 21.2 11.4 19 15.6 12 20 12 20z"/></svg><span class="cnt" id="favCnt" hidden>0</span></button>
-      <button class="ib" id="ordersBtn" type="button" aria-label="Pesanan saya"><svg viewBox="0 0 24 24"><path d="M9 5h10M9 12h10M9 19h10M4 5h.01M4 12h.01M4 19h.01"/></svg></button>
-      <button class="cart-btn" id="cartBtn" type="button" aria-label="Keranjang"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg><span>Keranjang</span><b id="cartCnt">0</b></button>
+<main id="home">
+  <section class="hero"><div class="wrap hero-in">
+    <div class="hero-txt">
+      <span class="kicker">Gratis untuk UMKM</span>
+      <h1>Toko online yang pesanannya <i>langsung</i> masuk WhatsApp.</h1>
+      <p>Masukkan produk dan nomor WhatsApp-mu, lalu bagikan link toko ke pelanggan. Mereka memilih barang, ongkir dan promo dihitung otomatis, dan pesanan yang rapi masuk ke chat-mu.</p>
+      <div class="hero-cta"><a class="btn" href="#buat">Buat toko gratis</a><a class="btn ghost" href="/demo">Lihat contoh toko</a></div>
+      <ul class="trust"><li><b>5 menit</b> sampai toko jadi</li><li><b>Rp0</b> tanpa biaya bulanan</li><li><b>0</b> aplikasi tambahan</li></ul>
     </div>
-  </div>
-</header>
+    <div class="mock" aria-hidden="true">
+      <div class="phone"><div class="ph-top">Toko Bu Sri</div><div class="ph-grid"><i></i><i></i><i></i><i></i></div><div class="ph-btn">Kirim pesanan lewat WhatsApp</div></div>
+      <div class="bubble"><b>Pesanan baru · TW-1042</b>2× Keripik Tempe (250 g)<br>1× Sambal Bawang<br><b>Total Rp58.000</b></div>
+    </div>
+  </div></section>
 
-<main>
-  <section class="hero">
-    <div class="wrap hero-in">
-      <div class="hero-txt">
-        <span class="kicker">Disangrai setiap Senin di Yogyakarta</span>
-        <h1>Kopi lokal yang <i>masih</i> segar saat sampai di cangkirmu.</h1>
-        <p>Biji kopi pilihan dari Aceh sampai Toraja, disangrai dalam jumlah kecil dan dikirim maksimal tiga hari setelahnya. Pesan di sini, bayar, dan konfirmasi langsung lewat WhatsApp.</p>
-        <div class="hero-cta"><a class="btn" href="#belanja">Belanja sekarang</a><a class="btn ghost" href="#cara">Cara pesan</a></div>
-        <ul class="trust"><li><b>14</b> produk pilihan</li><li><b>5</b> asal kopi Nusantara</li><li><b>3 hari</b> paling lama dari sangrai</li></ul>
-      </div>
-      <div class="hero-art" id="heroArt" aria-hidden="true"></div>
-    </div>
-  </section>
+  <section class="how" id="cara"><div class="wrap">
+    <span class="kicker">Cara kerja</span><h2>Tiga langkah, tanpa ribet.</h2>
+    <ol class="steps">
+      <li><b>Isi info toko dan produk</b><p>Nama toko, nomor WhatsApp, foto produk, varian dan harga, ongkir, sampai kode promo.</p></li>
+      <li><b>Terbitkan dan bagikan link</b><p>Tokomu langsung online di alamat sendiri. Bagikan ke status WhatsApp, Instagram, atau grup pelanggan.</p></li>
+      <li><b>Terima pesanan di WhatsApp</b><p>Setiap pesanan masuk lengkap: nomor pesanan, daftar barang, total, alamat, dan cara bayar.</p></li>
+    </ol>
+  </div></section>
 
-  <section class="shop" id="belanja" aria-label="Katalog">
-    <div class="wrap">
-      <div class="shop-h">
-        <div><span class="kicker">Katalog</span><h2>Pilih kopimu</h2></div>
-        <div class="tools">
-          <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Cari kopi, rasa, atau alat…" aria-label="Cari produk"></label>
-          <select id="sort" aria-label="Urutkan"><option value="best">Terlaris</option><option value="new">Terbaru</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option></select>
-        </div>
-      </div>
-      <div class="chips" id="cats" role="group" aria-label="Kategori"></div>
-      <div class="grid" id="grid" aria-live="polite"></div>
+  <section class="feat"><div class="wrap">
+    <div class="fgrid">
+      <div><b>Varian & stok</b><p>Ukuran, rasa, atau warna dengan harga berbeda. Produk habis otomatis tidak bisa dipesan.</p></div>
+      <div><b>Ongkir & COD</b><p>Atur pilihan pengiriman, biaya, bayar di tempat, dan batas gratis ongkir.</p></div>
+      <div><b>Kode promo</b><p>Diskon persen atau gratis ongkir, dengan minimal belanja.</p></div>
+      <div><b>Bisa diubah kapan saja</b><p>Ganti harga atau tambah produk dari HP, perubahan langsung tampil.</p></div>
     </div>
-  </section>
-
-  <section class="how" id="cara">
-    <div class="wrap">
-      <span class="kicker">Cara pesan</span><h2>Tiga langkah, tanpa daftar akun.</h2>
-      <ol class="steps">
-        <li><b>Pilih produk</b><p>Tentukan ukuran dan jenis gilingan sesuai alat seduhmu, lalu masukkan ke keranjang.</p></li>
-        <li><b>Isi data pengiriman</b><p>Pilih ambil di toko, kurir lokal, atau ekspedisi. Ongkir langsung terhitung.</p></li>
-        <li><b>Kirim lewat WhatsApp</b><p>Ringkasan pesanan otomatis masuk ke WhatsApp kami. Kami balas dengan info pembayaran.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="about" id="tentang">
-    <div class="wrap about-in">
-      <div><span class="kicker">Tentang kami</span><h2>Kedai kecil di Jalan Kaliurang.</h2>
-        <p>Senja Roastery berawal dari kedai kopi kecil yang ingin mengenalkan kopi Nusantara dengan cara sederhana. Kami menyangrai sendiri setiap minggu dan bekerja sama langsung dengan petani.</p></div>
-      <dl class="info">
-        <div><dt>Alamat</dt><dd id="iAddr"></dd></div>
-        <div><dt>Jam buka</dt><dd id="iHours"></dd></div>
-        <div><dt>WhatsApp</dt><dd><a id="iWa" target="_blank" rel="noopener"></a></dd></div>
-      </dl>
-    </div>
-  </section>
+    <div id="mine" class="mine" hidden></div>
+  </div></section>
 </main>
 
-<footer class="ftr"><div class="wrap ftr-in">
-  <span>© 2026 Senja Roastery</span>
-  <span class="demo">Toko fiktif untuk proyek portofolio. Dibuat oleh <a href="https://sandyytp-portofolio.my.id" target="_blank" rel="noopener">Sandy Teuku Pranata</a>.</span>
-</div></footer>
+<main id="editor" hidden>
+  <div class="wrap ed">
+    <div class="ed-h"><div><span class="kicker" id="edKicker">Toko baru</span><h1 id="edTitle">Buat tokomu</h1><p class="hint" id="edHint">Semua isian bisa diubah lagi nanti. Draf tersimpan otomatis di perangkat ini.</p></div></div>
 
-<!-- product modal -->
-<dialog id="pd" class="pd" aria-labelledby="pdName"><div class="pd-in" id="pdIn"></div></dialog>
+    <section class="card-s"><h2><span>1</span>Info toko</h2>
+      <div class="form g2">
+        <label>Nama toko<input id="fName" maxlength="50" placeholder="Contoh: Keripik Bu Sri" autocomplete="organization"></label>
+        <label>Nomor WhatsApp untuk pesanan<input id="fWa" inputmode="tel" placeholder="08xxxxxxxxxx" autocomplete="tel"></label>
+        <label class="full">Slogan singkat<input id="fTag" maxlength="90" placeholder="Contoh: Camilan rumahan renyah tanpa pengawet"></label>
+        <label class="full">Tentang toko (opsional)<textarea id="fAbout" maxlength="600" placeholder="Cerita singkat tokomu"></textarea></label>
+        <label>Kota<input id="fCity" maxlength="40" placeholder="Yogyakarta"></label>
+        <label>Jam buka (opsional)<input id="fHours" maxlength="60" placeholder="Setiap hari, 08.00–20.00"></label>
+        <label class="full">Alamat ambil di toko (opsional)<input id="fAddr" maxlength="140"></label>
+        <div class="full"><span class="lbl">Warna toko</span><div class="swatches" id="fColor"></div></div>
+      </div>
+    </section>
 
-<!-- drawer: cart / checkout / done / orders / favorites -->
-<div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Keranjang belanja" aria-hidden="true">
-  <header class="dr-h"><button class="back" id="drBack" type="button" aria-label="Kembali" hidden>←</button><h2 id="drTitle">Keranjang</h2><button class="x" id="drClose" type="button" aria-label="Tutup">✕</button></header>
-  <div class="dr-body" id="drBody"></div>
-  <footer class="dr-f" id="drFoot"></footer>
-</aside>
+    <section class="card-s"><h2><span>2</span>Produk</h2>
+      <div id="pList" class="plist"></div>
+      <button class="btn ghost" type="button" id="addP">+ Tambah produk</button>
+    </section>
+
+    <section class="card-s"><h2><span>3</span>Pengiriman & pembayaran</h2>
+      <div id="sList" class="rows"></div>
+      <button class="link-b" type="button" id="addS">+ Tambah pilihan pengiriman</button>
+      <div class="form g2" style="margin-top:16px"><label>Gratis ongkir untuk belanja minimal (kosongkan jika tidak ada)<input id="fFree" inputmode="numeric" placeholder="Contoh: 150.000"></label></div>
+    </section>
+
+    <section class="card-s"><h2><span>4</span>Kode promo <small>opsional</small></h2>
+      <div id="prList" class="rows"></div>
+      <button class="link-b" type="button" id="addPr">+ Tambah kode promo</button>
+    </section>
+
+    <div class="ed-bar"><div class="wrap ed-bar-in"><span class="hint" id="saveState">Belum diterbitkan</span><div><a class="btn ghost sm" id="viewBtn" target="_blank" rel="noopener" hidden>Lihat toko ↗</a><button class="btn" type="button" id="pubBtn">Terbitkan toko</button></div></div></div>
+  </div>
+</main>
+
+<dialog id="pDlg" class="bd-dlg" aria-labelledby="pDlgT"><form class="dlg-in form" id="pForm" novalidate>
+  <header><h2 id="pDlgT">Produk</h2><button class="x" type="button" data-close aria-label="Tutup">✕</button></header>
+  <div class="pimg-up"><div class="pimg-prev" id="pPrev"></div><label class="btn ghost sm">Pilih foto<input type="file" accept="image/*" id="pFile" hidden></label><button class="link-b" type="button" id="pImgDel" hidden>Hapus foto</button></div>
+  <label>Nama produk<input id="pName" maxlength="60" required></label>
+  <div class="g2"><label>Kategori<input id="pCat" maxlength="30" list="catL" placeholder="Contoh: Camilan"><datalist id="catL"></datalist></label>
+  <label>Stok (kosongkan jika tidak dibatasi)<input id="pStock" type="number" min="0" max="99999"></label></div>
+  <label>Deskripsi (opsional)<textarea id="pDesc" maxlength="400"></textarea></label>
+  <fieldset><legend>Varian dan harga</legend><div id="vList" class="rows"></div><button class="link-b" type="button" id="addV">+ Tambah varian</button></fieldset>
+  <label class="chk"><input type="checkbox" id="pActive" checked> Tampilkan di toko</label>
+  <div class="dlg-act"><button class="link-b danger" type="button" id="pDel">Hapus produk</button><button class="btn" type="submit">Simpan produk</button></div>
+</form></dialog>
+
+<dialog id="doneDlg" class="bd-dlg" aria-labelledby="doneT"><div class="dlg-in">
+  <div class="done"><div class="ck">✓</div><h3 id="doneT">Tokomu sudah online!</h3><p>Bagikan link ini ke pelanggan:</p></div>
+  <div class="copy"><input id="shopUrl" readonly aria-label="Link toko"><button class="btn sm" type="button" data-copy="shopUrl">Salin</button></div>
+  <div class="btns"><a class="btn wa" id="shareWa" target="_blank" rel="noopener">Bagikan ke WhatsApp</a><a class="btn ghost" id="openShop" target="_blank" rel="noopener">Buka toko</a></div>
+  <div class="keybox"><b>Simpan link kelola ini</b><p>Link ini satu-satunya cara mengubah tokomu dari perangkat lain. Jangan dibagikan ke orang lain.</p>
+    <div class="copy"><input id="editUrl" readonly aria-label="Link kelola"><button class="btn ghost sm" type="button" data-copy="editUrl">Salin</button></div></div>
+  <button class="btn dark full" type="button" data-close>Lanjut mengedit</button>
+</div></dialog>
 
 <div class="toast" id="toast" role="status"></div>
-<script src="products.js"></script>
-<script src="app.js"></script>
+<footer class="ftr"><div class="wrap ftr-in"><span>© 2026 Toko WA</span><span>Dibuat oleh <a href="https://sandyytp-portofolio.my.id" target="_blank" rel="noopener">Sandy Teuku Pranata</a></span></div></footer>
+<script src="/builder.js"></script>
 </body>
 </html>

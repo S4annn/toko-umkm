@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Senja Roastery · Kopi lokal disangrai segar di Yogyakarta</title>
+<meta name="description" content="Toko online kopi lokal: biji kopi Nusantara yang disangrai setiap minggu, drip bag, alat seduh, dan merchandise. Pesan langsung lewat WhatsApp.">
+<meta name="theme-color" content="#f7f2ea">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Senja Roastery · Toko kopi online">
+<meta property="og:description" content="Kopi lokal disangrai segar di Yogyakarta. Pesan langsung lewat WhatsApp.">
+<meta property="og:image" content="/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#belanja">Langsung ke produk</a>
+<div class="promo-bar" id="promoBar">Gratis ongkir kurir Jogja untuk belanja di atas Rp150.000 · Pakai kode <b>SENJA10</b> untuk diskon 10%</div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a href="#" class="logo" aria-label="Senja Roastery, ke atas"><span class="sun" aria-hidden="true"></span>Senja<em>Roastery</em></a>
+    <nav class="links" aria-label="Utama"><a href="#belanja">Belanja</a><a href="#cara">Cara pesan</a><a href="#tentang">Tentang kami</a></nav>
+    <div class="acts">
+      <button class="ib" id="favBtn" type="button" aria-label="Favorit"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.3 8.4 3 5 6.4 5c2 0 3.3 1.1 4 2.3h3.2C14.3 6.1 15.6 5 17.6 5 21 5 22.7 8.4 21.2 11.4 19 15.6 12 20 12 20z"/></svg><span class="cnt" id="favCnt" hidden>0</span></button>
+      <button class="ib" id="ordersBtn" type="button" aria-label="Pesanan saya"><svg viewBox="0 0 24 24"><path d="M9 5h10M9 12h10M9 19h10M4 5h.01M4 12h.01M4 19h.01"/></svg></button>
+      <button class="cart-btn" id="cartBtn" type="button" aria-label="Keranjang"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg><span>Keranjang</span><b id="cartCnt">0</b></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-txt">
+        <span class="kicker">Disangrai setiap Senin di Yogyakarta</span>
+        <h1>Kopi lokal yang <i>masih</i> segar saat sampai di cangkirmu.</h1>
+        <p>Biji kopi pilihan dari Aceh sampai Toraja, disangrai dalam jumlah kecil dan dikirim maksimal tiga hari setelahnya. Pesan di sini, bayar, dan konfirmasi langsung lewat WhatsApp.</p>
+        <div class="hero-cta"><a class="btn" href="#belanja">Belanja sekarang</a><a class="btn ghost" href="#cara">Cara pesan</a></div>
+        <ul class="trust"><li><b>14</b> produk pilihan</li><li><b>5</b> asal kopi Nusantara</li><li><b>3 hari</b> paling lama dari sangrai</li></ul>
+      </div>
+      <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="shop" id="belanja" aria-label="Katalog">
+    <div class="wrap">
+      <div class="shop-h">
+        <div><span class="kicker">Katalog</span><h2>Pilih kopimu</h2></div>
+        <div class="tools">
+          <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Cari kopi, rasa, atau alat…" aria-label="Cari produk"></label>
+          <select id="sort" aria-label="Urutkan"><option value="best">Terlaris</option><option value="new">Terbaru</option><option value="low">Harga terendah</option><option value="high">Harga tertinggi</option></select>
+        </div>
+      </div>
+      <div class="chips" id="cats" role="group" aria-label="Kategori"></div>
+      <div class="grid" id="grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="how" id="cara">
+    <div class="wrap">
+      <span class="kicker">Cara pesan</span><h2>Tiga langkah, tanpa daftar akun.</h2>
+      <ol class="steps">
+        <li><b>Pilih produk</b><p>Tentukan ukuran dan jenis gilingan sesuai alat seduhmu, lalu masukkan ke keranjang.</p></li>
+        <li><b>Isi data pengiriman</b><p>Pilih ambil di toko, kurir lokal, atau ekspedisi. Ongkir langsung terhitung.</p></li>
+        <li><b>Kirim lewat WhatsApp</b><p>Ringkasan pesanan otomatis masuk ke WhatsApp kami. Kami balas dengan info pembayaran.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="about" id="tentang">
+    <div class="wrap about-in">
+      <div><span class="kicker">Tentang kami</span><h2>Kedai kecil di Jalan Kaliurang.</h2>
+        <p>Senja Roastery berawal dari kedai kopi kecil yang ingin mengenalkan kopi Nusantara dengan cara sederhana. Kami menyangrai sendiri setiap minggu dan bekerja sama langsung dengan petani.</p></div>
+      <dl class="info">
+        <div><dt>Alamat</dt><dd id="iAddr"></dd></div>
+        <div><dt>Jam buka</dt><dd id="iHours"></dd></div>
+        <div><dt>WhatsApp</dt><dd><a id="iWa" target="_blank" rel="noopener"></a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr"><div class="wrap ftr-in">
+  <span>© 2026 Senja Roastery</span>
+  <span class="demo">Toko contoh. <a href="/">Buat toko WhatsApp-mu sendiri</a>, gratis.</span>
+</div></footer>
+
+<!-- product modal -->
+<dialog id="pd" class="pd" aria-labelledby="pdName"><div class="pd-in" id="pdIn"></div></dialog>
+
+<!-- drawer: cart / checkout / done / orders / favorites -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Keranjang belanja" aria-hidden="true">
+  <header class="dr-h"><button class="back" id="drBack" type="button" aria-label="Kembali" hidden>←</button><h2 id="drTitle">Keranjang</h2><button class="x" id="drClose" type="button" aria-label="Tutup">✕</button></header>
+  <div class="dr-body" id="drBody"></div>
+  <footer class="dr-f" id="drFoot"></footer>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="/products.js"></script>
+<script>
+(function () {
+  const rp = n => 'Rp' + Math.round(n || 0).toLocaleString('id-ID');
+  const $ = s => document.querySelector(s);
+  const boot = () => { const sc = document.createElement('script'); sc.src = '/app.js'; document.body.appendChild(sc); };
+  function shade(hex, f) { const n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; return '#' + [r, g, b].map(v => Math.max(0, Math.min(255, Math.round(v * f))).toString(16).padStart(2, '0')).join(''); }
+  function fill() {
+    const S = STORE, cats = new Set(PRODUCTS.map(p => p.cat));
+    document.documentElement.style.setProperty('--acc', S.color); document.documentElement.style.setProperty('--acc2', shade(S.color, .85));
+    document.title = S.name + (S.tagline ? ' · ' + S.tagline : '');
+    $('meta[name=description]').content = S.tagline || ('Belanja di ' + S.name + ' dan pesan langsung lewat WhatsApp.');
+    $('meta[property="og:title"]').content = S.name; $('meta[property="og:description"]').content = S.tagline || 'Pesan langsung lewat WhatsApp.';
+    $('.logo').innerHTML = `<span class="sun" aria-hidden="true"></span>${S.name.replace(/[<&]/g, '')}`;
+    $('.logo').setAttribute('aria-label', S.name + ', ke atas');
+    const promo = Object.entries(S.promos)[0], bits = [];
+    if (S.freeShipMin) bits.push(`Gratis ongkir untuk belanja di atas ${rp(S.freeShipMin)}`);
+    if (promo) bits.push(`Pakai kode <b>${promo[0]}</b>: ${promo[1].label.replace(/[<&]/g, '')}`);
+    bits.length ? ($('#promoBar').innerHTML = bits.join(' · ')) : $('#promoBar').remove();
+    $('.hero .kicker').textContent = S.city ? `Belanja online · ${S.city}` : 'Belanja online';
+    $('.hero h1').textContent = S.name;
+    $('.hero-txt > p').textContent = S.tagline || 'Pilih produk, isi alamat, lalu pesanan langsung terkirim ke WhatsApp kami.';
+    $('.trust').innerHTML = `<li><b>${PRODUCTS.length}</b> produk</li><li><b>${cats.size}</b> kategori</li><li><b>${S.shipping.length}</b> pilihan pengiriman</li>`;
+    $('#belanja h2').textContent = 'Pilih produk';
+    $('#q').placeholder = 'Cari produk…';
+    $('.steps li:first-child p').textContent = 'Tentukan varian dan jumlahnya, lalu masukkan ke keranjang.';
+    $('#tentang h2').textContent = 'Tentang ' + S.name;
+    $('#tentang .about-in > div p').textContent = S.about || (S.name + (S.city ? ' melayani pesanan dari ' + S.city + ' dan sekitarnya.' : ' menerima pesanan lewat WhatsApp.'));
+    if (!S.address) $('#iAddr').closest('div').remove(); if (!S.hours) $('#iHours').closest('div').remove();
+    $('.ftr-in').innerHTML = `<span>© ${new Date().getFullYear()} ${S.name.replace(/[<&]/g, '')}</span><span class="demo">Toko ini dibuat dengan <a href="/">Toko WA</a>, gratis untuk UMKM.</span>`;
+  }
+  function notFound(msg) {
+    document.querySelector('main').innerHTML = `<section class="wrap" style="padding:120px 0;text-align:center"><h1 style="font-size:40px">${msg}</h1><p>Periksa kembali tautannya, atau buat tokomu sendiri.</p><p style="margin-top:24px"><a class="btn" href="/">Buat toko gratis</a></p></section>`;
+    ['.promo-bar', '.acts', '.links', '.ftr'].forEach(s => { const e = $(s); if (e) e.remove(); }); const l = $('.logo'); l.href = '/'; l.innerHTML = '<span class="sun" aria-hidden="true"></span>Toko<em>WA</em>';
+  }
+  const m = location.pathname.match(/^\/t\/([a-z0-9-]+)\/?$/);
+  if (!m) { const b = document.createElement('div'); b.className = 'demo-bar'; b.innerHTML = 'Ini <b>toko contoh</b> untuk melihat tampilan. <a href="/">Buat toko WhatsApp-mu sendiri, gratis →</a>'; document.body.prepend(b); boot(); return; }
+  fetch('/api/stores/' + m[1]).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(({ store: s }) => {
+    window.STORE = { ...s, demo: false, shipping: s.shipping.map(x => ({ ...x, freeOk: x.cost > 0 })), promos: Object.fromEntries(s.promos.map(p => [p.code, { type: p.type, v: p.v, min: p.min, label: (p.type === 'pct' ? `diskon ${p.v}%` : 'gratis ongkir') + (p.min ? ` min. belanja ${rp(p.min)}` : '') }])) };
+    window.PRODUCTS = s.products.filter(p => p.active !== false).map(p => ({ ...p, price: Object.fromEntries(p.variants.map(v => [v.name, v.price])) }));
+    window.CATS = [...new Set(PRODUCTS.map(p => p.cat))];
+    fill(); boot();
+  }).catch(st => notFound(st === 404 ? 'Toko tidak ditemukan' : 'Toko sedang tidak bisa dibuka'));
+})();
+</script>
+</body>
+</html>

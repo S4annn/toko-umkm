@@ -1,24 +1,29 @@
 /* Data toko. Pemilik cukup mengubah file ini untuk menambah atau mengganti produk. */
-const STORE = {
+var STORE = {
   name: 'Senja Roastery',
+  slug: 'demo',
+  demo: true,
+  color: '#c2562d',
+  freeShipMin: 150000,
+  about: 'Senja Roastery berawal dari kedai kopi kecil yang ingin mengenalkan kopi Nusantara dengan cara sederhana. Kami menyangrai sendiri setiap minggu dan bekerja sama langsung dengan petani.',
   tagline: 'Kopi lokal disangrai segar di Yogyakarta',
   wa: '6281234567890', // nomor WhatsApp penjual (contoh), format 62…
   city: 'Yogyakarta',
   address: 'Jl. Kaliurang Km 5, Sleman, Yogyakarta',
   hours: 'Setiap hari, 08.00–21.00',
-  promos: { SENJA10: { type: 'pct', v: 10, min: 100000, label: 'Diskon 10% min. belanja Rp100.000' }, ONGKIRGRATIS: { type: 'ship', v: 0, min: 150000, label: 'Gratis ongkir kurir lokal min. Rp150.000' } },
+  promos: { SENJA10: { type: 'pct', v: 10, min: 100000, label: 'Diskon 10% min. belanja Rp100.000' }, ONGKIRGRATIS: { type: 'ship', v: 0, min: 150000, label: 'Gratis ongkir min. belanja Rp150.000' } },
   shipping: [
-    { id: 'pickup', name: 'Ambil di toko', desc: 'Siap dalam 1 jam', cost: 0 },
-    { id: 'local', name: 'Kurir lokal Jogja', desc: 'Sampai hari ini', cost: 12000 },
+    { id: 'pickup', name: 'Ambil di toko', desc: 'Siap dalam 1 jam', cost: 0, cod: true },
+    { id: 'local', name: 'Kurir lokal Jogja', desc: 'Sampai hari ini', cost: 12000, cod: true, freeOk: true },
     { id: 'jawa', name: 'Ekspedisi Pulau Jawa', desc: '2–3 hari kerja', cost: 18000 },
     { id: 'luar', name: 'Ekspedisi luar Jawa', desc: '3–6 hari kerja', cost: 35000 }
   ]
 };
 
-const CATS = ['Biji kopi', 'Drip bag', 'Alat seduh', 'Merchandise'];
+var CATS = ['Biji kopi', 'Drip bag', 'Alat seduh', 'Merchandise'];
 
 /* art: jenis ilustrasi, c: warna utama, a: warna aksen */
-const PRODUCTS = [
+var PRODUCTS = [
   { id: 'gayo-wine', cat: 'Biji kopi', name: 'Aceh Gayo Wine', origin: 'Gayo, Aceh', process: 'Natural', roast: 'Medium', notes: ['Anggur merah', 'Cokelat hitam', 'Rempah'], desc: 'Biji arabika dari dataran tinggi Gayo yang difermentasi lebih lama. Manis, kompleks, dan cocok diseduh manual.', art: 'bag', c: '#6b1f2a', a: '#f4c7a1', price: { '100 g': 62000, '250 g': 135000, '1 kg': 480000 }, grind: true, stock: 24, best: true, rating: 4.9, sold: 312 },
   { id: 'kintamani', cat: 'Biji kopi', name: 'Bali Kintamani', origin: 'Kintamani, Bali', process: 'Full wash', roast: 'Light', notes: ['Jeruk', 'Gula aren', 'Bersih'], desc: 'Kopi dari lereng Gunung Batur dengan rasa jeruk yang segar. Pilihan aman untuk yang baru belajar seduh manual.', art: 'bag', c: '#d9822b', a: '#fff1d6', price: { '100 g': 55000, '250 g': 118000, '1 kg': 420000 }, grind: true, stock: 40, rating: 4.8, sold: 241 },
   { id: 'toraja', cat: 'Biji kopi', name: 'Toraja Sapan', origin: 'Toraja, Sulawesi', process: 'Semi wash', roast: 'Medium dark', notes: ['Karamel', 'Kayu manis', 'Body tebal'], desc: 'Body tebal dengan rasa karamel dan sedikit rempah. Mantap untuk kopi susu maupun tubruk.', art: 'bag', c: '#2f4a3a', a: '#e6d3a3', price: { '100 g': 58000, '250 g': 125000, '1 kg': 450000 }, grind: true, stock: 18, rating: 4.7, sold: 188 },
@@ -76,4 +81,12 @@ function art(p, opt = {}) {
       <path d="M120 150 H260" stroke="${a}" stroke-width="5"/><text x="190" y="250" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="22" font-weight="700" fill="${a}">senja</text>`
   };
   return `<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>${shade}</defs>${bg !== 'none' ? `<rect width="400" height="400" fill="${bg}"/>` : ''}${shapes[p.art] || shapes.bag}</svg>`;
+}
+
+/* gambar produk: foto unggahan pemilik, ilustrasi (toko contoh), atau huruf awal */
+function pimg(p) {
+  if (p.img) return `<img src="/api/img/${p.img}" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block">`;
+  if (p.art) return art(p);
+  const ch = (String(p.name || '?').trim()[0] || '?').toUpperCase(), c = STORE.color || '#c2562d';
+  return `<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="200" cy="200" r="120" fill="${c}" opacity=".14"/><text x="200" y="258" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="170" font-weight="700" fill="${c}">${ch.replace(/[<&]/g, '')}</text></svg>`;
 }

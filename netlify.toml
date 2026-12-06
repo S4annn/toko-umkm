@@ -1,2 +1,17 @@
 [build]
   publish = "."
+
+[[redirects]]
+  from = "/t/*"
+  to = "/store.html"
+  status = 200
+
+[[redirects]]
+  from = "/demo"
+  to = "/store.html"
+  status = 200
+
+[[redirects]]
+  from = "/kelola"
+  to = "/index.html"
+  status = 200
